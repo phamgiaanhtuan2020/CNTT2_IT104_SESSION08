@@ -1,9 +1,3 @@
-*,
-*::before,
-*::after {
-  box-sizing: border-box; /* thêm cho Lesson 02 */
-}
-
 body {
   margin: 0;
   font-family: 'Inter', Arial, sans-serif;
