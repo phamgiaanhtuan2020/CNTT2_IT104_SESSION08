@@ -1,0 +1,85 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /* thêm cho Lesson 02 */
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  line-height: 1.6;
+  color: #22303c;
+  background-color: #f5f9fb;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  border-bottom: 2px solid #1f6f8b;
+  background-color: #ffffff;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #17566c;
+}
+
+nav ul {
+  margin: 0.25rem 0 0;
+}
+
+nav a {
+  color: #17566c;
+}
+
+main {
+  width: 90%;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  color: #17566c;
+}
+
+.overlay {
+  position: fixed; /* thêm */
+  top: 0; /* thêm */
+  right: 0; /* thêm */
+  bottom: 0; /* thêm */
+  left: 0; /* thêm */
+  z-index: 20; /* thêm: cao hơn header (10) */
+  background-color: rgba(20, 33, 43, 0.6);
+}
+
+.dialog {
+  position: relative; /* thêm: mốc cho .close-link */
+  width: 90%; /* thêm: Lesson 02 */
+  max-width: 720px; /* thêm */
+  margin: 4rem auto; /* thêm: căn giữa ngang */
+  padding: 1.5rem 2.5rem 1.5rem 1.5rem; /* thêm */
+  border-radius: 12px; /* thêm */
+  background-color: #ffffff;
+}
+
+.dialog h2 {
+  margin: 0 0 0.75rem;
+}
+
+.close-link {
+  position: absolute; /* thêm */
+  top: 1.25rem; /* thêm */
+  right: 1.5rem; /* thêm */
+  font-weight: 700;
+  color: #17566c;
+}
+
+footer {
+  padding: 1rem;
+  font-size: 0.875rem;
+  color: #4d5b66;
+}

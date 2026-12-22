@@ -1,0 +1,52 @@
+body {
+  margin: 0; /* thêm */
+  padding: 1.5rem 2rem; /* thêm */
+  font-family: 'Work Sans', Arial, sans-serif;
+  line-height: 1.5;
+  color: #2e2a26;
+  background-color: #f6f1ea;
+}
+
+.site-name {
+  margin: 0 0 1rem; /* thêm */
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #8a3d1c;
+}
+
+h1 {
+  margin: 0 0 0.75rem; /* thêm */
+  font-size: 1.75rem;
+  color: #8a3d1c;
+}
+
+.dish-card {
+  width: 48%; /* thêm */
+  min-width: 20rem; /* thêm */
+  margin: 1.25rem auto; /* thêm: căn giữa khối + khoảng cách dọc */
+  padding: 1.25rem 1.75rem; /* thêm */
+  border-top: 1px solid #e6dfd5; /* thêm */
+  border-right: 1px solid #e6dfd5; /* thêm */
+  border-bottom: 1px solid #e6dfd5; /* thêm */
+  border-left: 0.3125rem solid #8a3d1c; /* thêm: 5px quy ra rem */
+  border-radius: 0.625rem; /* thêm */
+  background-color: #ffffff;
+}
+
+.dish-name {
+  margin: 0 0 0.5rem; /* thêm */
+  font-size: 1.25rem;
+  color: #8a3d1c;
+}
+
+.dish-price {
+  margin: 0.5rem 0 0; /* thêm */
+  font-weight: 700;
+  color: #8a3d1c;
+}
+
+footer {
+  margin-top: 1.5rem; /* thêm */
+  font-size: 0.875rem;
+  color: #5b534b;
+}
